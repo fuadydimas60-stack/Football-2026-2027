@@ -1,0 +1,17 @@
+{
+  "name": "pes-2026-eropa-indonesia",
+  "version": "1.0.0",
+  "description": "PES 2026: Update Eropa & Indonesia 2026/2027 (Android APK via Capacitor + GitHub Actions)",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android",
+    "build:apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/android": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}

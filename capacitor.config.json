@@ -1,0 +1,12 @@
+{
+  "appId": "com.dimas.pes2026",
+  "appName": "PES 2026",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#070c17"
+  }
+}
